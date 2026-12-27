@@ -122,6 +122,7 @@ int M2NDPConfig::next_clock_domain() {
   if (m_core_time <= smallest) {
     m_core_time += m_core_period;
     mask |= CORE;
+    m_core_cycle++;
   }
   if(m_dram_time <= smallest) {
     m_dram_time += m_dram_period;
